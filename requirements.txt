@@ -1,0 +1,14 @@
+Flask==2.2.5
+tensorflow==2.13.0
+keras==2.13.1
+opencv-python==4.8.0.76
+numpy==1.23.5
+pandas==1.5.3
+Pillow==9.5.0
+scikit-learn==1.2.2
+matplotlib==3.7.1
+seaborn==0.12.2
+ultralytics==8.0.20
+SQLAlchemy==1.4.46
+joblib==1.2.0
+tqdm==4.65.0

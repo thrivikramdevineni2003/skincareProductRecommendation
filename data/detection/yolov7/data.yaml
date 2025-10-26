@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Acne', 'spots', 'wrinkles']
+
+roboflow:
+  workspace: dataset-aq7x0
+  project: skin_cancer-7b7pp
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dataset-aq7x0/skin_cancer-7b7pp/dataset/2
